@@ -1,0 +1,12 @@
+Package: luma-plasma
+Version: 0.1.0
+Architecture: all
+Section: kde
+Priority: optional
+Maintainer: Luma contributors <luma-plasma@example.invalid>
+Depends: python3 (>= 3.11), python3-pyqt5, python3-pyqt5.qtsvg, qtwayland5, qt5-image-formats-plugins, plasma-workspace (>= 4:6.3), libkf6config-bin, libkf6kcmutils-bin
+Suggests: konsole, kde-config-sddm
+Description: Wallpaper and color studio for KDE Plasma 6
+ Build palettes from local images, edit individual colors, preview
+ themes, save profiles and restore previous appearance settings.
+ Includes the optional Luma Motion Plasma wallpaper.

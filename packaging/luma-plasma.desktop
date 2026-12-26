@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=Luma
+GenericName=Plasma appearance studio
+GenericName[ru]=Оформление Plasma
+GenericName[de]=Designstudio für Plasma
+GenericName[es]=Diseño de Plasma
+GenericName[fr]=Apparence de Plasma
+Comment=Design a palette from a wallpaper or edit it by hand
+Comment[ru]=Подбор цветов по обоям и ручная настройка оформления
+Exec=luma-plasma
+Icon=luma-plasma
+Terminal=false
+Categories=Settings;DesktopSettings;Qt;KDE;
+Keywords=Wallpaper;Palette;Theme;Plasma;
+Keywords[ru]=Обои;Цвета;Палитра;Темы;
+StartupNotify=true

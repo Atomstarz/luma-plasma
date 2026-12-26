@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+cd /usr/share/luma-plasma
+exec /usr/bin/python3 -EsB -m luma "$@"

@@ -1,0 +1,14 @@
+{
+  "KPackageStructure": "Plasma/Wallpaper",
+  "KPlugin": {
+    "Id": "org.luma.motion",
+    "Name": "Luma Motion",
+    "Description": "Slow zoom for a wallpaper chosen in Luma",
+    "Description[ru]": "Плавное приближение обоев из Luma",
+    "License": "GPL-3.0-or-later",
+    "Version": "0.1.0",
+    "Icon": "luma-plasma"
+  },
+  "X-KDE-ParentApp": "org.kde.plasmashell",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

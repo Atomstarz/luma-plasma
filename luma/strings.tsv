@@ -1,0 +1,110 @@
+studio	Студия	Studio	Studio	Estudio	Studio
+library	Библиотека	Library	Bibliothek	Biblioteca	Bibliothèque
+home	Оформление	Appearance	Design	Apariencia	Apparence
+walls	Обои	Wallpapers	Hintergründe	Fondos	Fonds d’écran
+palette	Палитра	Palette	Palette	Paleta	Palette
+desk	Рабочий стол	Desktop	Arbeitsfläche	Escritorio	Bureau
+apps	Приложения	Applications	Anwendungen	Aplicaciones	Applications
+profiles	Мои темы	My themes	Meine Designs	Mis temas	Mes thèmes
+schedule	Расписание	Schedule	Zeitplan	Horario	Planning
+history	История	History	Verlauf	Historial	Historique
+save	Сохранить	Save	Speichern	Guardar	Enregistrer
+apply	Применить	Apply	Anwenden	Aplicar	Appliquer
+look	Стиль палитры	Palette style	Palettenstil	Estilo de paleta	Style de palette
+light	Светлая	Light	Hell	Claro	Clair
+dark	Тёмная	Dark	Dunkel	Oscuro	Sombre
+natural	Природная	Natural	Natürlich	Natural	Naturel
+warm	Тёплая	Warm	Warm	Cálido	Chaud
+twilight	Сумерки	Twilight	Dämmerung	Ocaso	Crépuscule
+vivid	Яркая	Vivid	Leuchtend	Intenso	Éclatant
+muted	Мягкая	Muted	Sanft	Suave	Doux
+oled	OLED	OLED	OLED	OLED	OLED
+iris	Ирис	Iris	Iris	Iris	Iris
+fjord	Фьорд	Fjord	Fjord	Fiordo	Fjord
+peach	Персик	Peach	Pfirsich	Melocotón	Pêche
+pine	Хвоя	Pine	Kiefer	Pino	Pin
+night	Ночь	Night	Nacht	Noche	Nuit
+sand	Дюны	Dunes	Dünen	Dunas	Dunes
+day	День	Day	Tag	Día	Jour
+wallpaper	Обои рабочего стола	Desktop wallpaper	Hintergrundbild	Fondo de escritorio	Fond du bureau
+colors	Цвета KDE	KDE colors	KDE-Farben	Colores KDE	Couleurs KDE
+motion	Плавное приближение · Luma Motion	Slow zoom · Luma Motion	Sanfter Zoom · Luma Motion	Zoom lento · Luma Motion	Zoom lent · Luma Motion
+lock	Такие же обои на экране блокировки	Match lock screen wallpaper	Gleiches Bild auf Sperrbildschirm	Usar también en pantalla de bloqueo	Aussi sur l’écran de verrouillage
+choose	Выбрать файл…	Choose file…	Datei wählen…	Elegir archivo…	Choisir un fichier…
+custom	Свои обои	Custom image	Eigenes Bild	Imagen propia	Image perso
+change	Изменить	Change	Ändern	Cambiar	Modifier
+random	Случайная палитра	Shuffle palette	Zufallspalette	Paleta aleatoria	Palette aléatoire
+accent	Акцент	Accent	Akzent	Acento	Accent
+window	Окно	Window	Fenster	Ventana	Fenêtre
+view	Область содержимого	Content area	Inhalt	Contenido	Contenu
+button	Кнопки	Buttons	Schaltflächen	Botones	Boutons
+text	Текст	Text	Text	Texto	Texte
+header	Заголовок	Title bar	Titelleiste	Barra de título	Barre de titre
+link	Ссылки	Links	Links	Enlaces	Liens
+selection	Выделение	Selection	Auswahl	Selección	Sélection
+source	Оттенки обоев	Wallpaper colors	Bildfarben	Colores del fondo	Couleurs du fond
+tint	Насыщенность фона	Background tint	Farbstich	Tinte del fondo	Teinte du fond
+manual	Ручная настройка	Manual controls	Manuell	Ajustes manuales	Réglages manuels
+auto	Сбросить правки	Reset edits	Anpassungen löschen	Restablecer	Réinitialiser
+contrast	Слишком низкий контраст текста. Измени фон или цвет текста.	Text contrast is too low. Change text or background.	Kontrast zu gering. Text oder Hintergrund ändern.	Contraste bajo. Cambia el texto o el fondo.	Contraste faible. Modifier le texte ou le fond.
+preview	Предпросмотр	Preview	Vorschau	Vista previa	Aperçu
+files	Файлы	Files	Dateien	Archivos	Fichiers
+docs	Документы	Documents	Dokumente	Documentos	Documents
+photos	Фото	Photos	Fotos	Fotos	Photos
+music	Музыка	Music	Musik	Música	Musique
+main	Главная	Home	Start	Inicio	Accueil
+panel	Все панели	All panels	Alle Leisten	Todos los paneles	Tous les panneaux
+location	Расположение	Position	Position	Posición	Position
+top	Сверху	Top	Oben	Arriba	Haut
+bottom	Снизу	Bottom	Unten	Abajo	Bas
+left	Слева	Left	Links	Izquierda	Gauche
+right	Справа	Right	Rechts	Derecha	Droite
+height	Толщина	Thickness	Dicke	Grosor	Épaisseur
+opacity	Прозрачность	Opacity	Deckkraft	Opacidad	Opacité
+opaque	Непрозрачная	Opaque	Deckend	Opaco	Opaque
+adaptive	Адаптивная	Adaptive	Adaptiv	Adaptable	Adaptatif
+translucent	Полупрозрачная	Translucent	Transparent	Translúcido	Translucide
+floating	Плавающая панель	Floating panel	Schwebende Leiste	Panel flotante	Panneau flottant
+speed	Длительность анимаций	Animation duration	Animationsdauer	Duración de animación	Durée des animations
+blur	Размытие KWin	KWin blur	KWin-Unschärfe	Desenfoque KWin	Flou KWin
+on	Вкл.	On	Ein	Sí	Oui
+off	Выкл.	Off	Aus	No	Non
+keep	Не менять	Keep current	Unverändert	Sin cambios	Inchangé
+plasma	Стиль Plasma	Plasma style	Plasma-Stil	Estilo Plasma	Style Plasma
+icons	Значки	Icons	Symbole	Iconos	Icônes
+cursor	Курсор	Cursor	Mauszeiger	Cursor	Curseur
+sound	Системные звуки	System sounds	Systemklänge	Sonidos	Sons système
+font	Шрифт интерфейса · 10 пт	UI font · 10 pt	Schrift · 10 pt	Fuente · 10 pt	Police · 10 pt
+more	Настройки KDE	KDE settings	KDE-Einstellungen	Ajustes KDE	Paramètres KDE
+effects	Эффекты окон	Desktop effects	Arbeitsflächen-Effekte	Efectos	Effets
+decor	Рамки окон	Window decoration	Fensterdekoration	Decoración	Décoration
+login	Вход SDDM	SDDM login	SDDM-Anmeldung	Acceso SDDM	Connexion SDDM
+launch	Меню и виджеты	Menu and widgets	Menü und Widgets	Menú y widgets	Menu et widgets
+terminal	Новый профиль Konsole по умолчанию	New default Konsole profile	Neues Konsole-Standardprofil	Perfil predeterminado de Konsole	Nouveau profil Konsole par défaut
+kit	Экспорт для приложений	Export for apps	Export für Apps	Exportar para apps	Exporter pour les applis
+kitinfo	В ZIP входят схемы KDE и Konsole, стили GTK и темы для Firefox и Chromium. Установка вручную.	ZIP includes KDE, Konsole, GTK, Firefox and Chromium theme files. Install manually.	ZIP mit Designs für KDE, Konsole, GTK, Firefox und Chromium. Manuell installieren.	ZIP con temas de KDE, Konsole, GTK, Firefox y Chromium. Instalación manual.	Thèmes KDE, Konsole, GTK, Firefox et Chromium en ZIP. Installation manuelle.
+appinfo	Программы с собственной темой могут игнорировать цвета KDE. Некоторым приложениям нужен перезапуск.	Apps with custom themes may ignore KDE colors. Some apps need a restart.	Eigene Designs können KDE-Farben ignorieren. Manche Apps erfordern einen Neustart.	Algunas apps ignoran los colores de KDE o requieren un reinicio.	Certaines applis ignorent les couleurs KDE ou nécessitent un redémarrage.
+external	Откроются системные настройки. Эти изменения не входят в историю Luma.	System settings open separately. These changes are outside Luma history.	Externe Einstellungen werden nicht im Verlauf gespeichert.	Se abren ajustes externos. Los cambios no se guardan en Luma.	Ces réglages externes ne figurent pas dans l’historique.
+import	Импорт	Import	Importieren	Importar	Importer
+export	Экспорт темы	Export theme	Design exportieren	Exportar tema	Exporter le thème
+share	Экспорт включает текущие обои. При импорте загружаются только палитра и обои.	Export includes your wallpaper. Import loads palette and wallpaper only.	Export inkl. Hintergrundbild. Import nur für Farben und Bild.	Se exporta el fondo. Solo se importan paleta y fondo.	Export avec image. L’import se limite à la palette et au fond.
+name	Название темы	Theme name	Designname	Nombre del tema	Nom du thème
+load	Открыть	Open	Öffnen	Abrir	Ouvrir
+delete	Удалить	Delete	Löschen	Eliminar	Supprimer
+empty	Здесь появятся сохранённые темы.	Saved themes will appear here.	Gespeicherte Designs erscheinen hier.	Aquí aparecerán tus temas.	Les thèmes enregistrés apparaîtront ici.
+back	Вернуть исходное оформление	Restore original appearance	Original wiederherstellen	Restaurar aspecto original	Revenir au style initial
+restore	Восстановить	Restore	Wiederherstellen	Restaurar	Restaurer
+histinfo	Записи возвращают только параметры, изменённые при выбранном применении. Исходные значения хранятся отдельно.	Each entry restores only the settings changed in that operation. Original values are stored separately.	Jeder Eintrag stellt nur die damals geänderten Werte wieder her. Originalwerte bleiben separat.	Cada entrada restaura solo los ajustes de esa operación. Los originales se guardan aparte.	Chaque entrée restaure uniquement les réglages de cette opération. Les valeurs initiales restent disponibles.
+confirm	Оставить изменения?	Keep changes?	Änderungen behalten?	¿Guardar cambios?	Conserver les modifications ?
+undo	Отменить	Revert	Zurücksetzen	Revertir	Annuler
+yes	Оставить	Keep	Behalten	Guardar	Conserver
+error	Не удалось выполнить действие	Action failed	Aktion fehlgeschlagen	Error de operación	Échec de l’action
+done	Готово	Done	Fertig	Listo	Terminé
+nokde	Для применения запусти Luma в своей сессии Plasma 6 без sudo. Нужен пакет libkf6config-bin.	Run in your Plasma 6 session without sudo. Install libkf6config-bin.	Unter Plasma 6 ohne sudo starten. libkf6config-bin installieren.	Abre en Plasma 6 sin sudo. Instala libkf6config-bin.	Lancer sous Plasma 6 sans sudo avec libkf6config-bin.
+active	Переключать темы автоматически	Switch themes automatically	Automatisch wechseln	Cambio automático	Changement automatique
+timing	Выбери две сохранённые темы. Пока Luma открыта, они применяются без подтверждения, начиная с текущего периода.	Choose two saved themes. While Luma is open, it applies them without confirmation, starting with the current period.	Zwei Designs wählen. Solange Luma offen ist, wechselt es ab sofort ohne Rückfrage.	Elige dos temas. Con Luma abierto, se aplican sin confirmar desde el período actual.	Choisir deux thèmes. Tant que Luma reste ouvert, ils s’appliquent sans confirmation dès maintenant.
+need	Сохрани две разные темы и укажи разное время.	Save two distinct themes and choose different times.	Zwei Designs speichern und verschiedene Zeiten wählen.	Guarda dos temas y elige horas distintas.	Enregistrer deux thèmes et choisir deux heures différentes.
+builtin	Готовые темы	Built-in themes	Mitgeliefert	Temas incluidos	Thèmes inclus
+folders	Цвет обычных папок по акценту	Accent for generic folders	Akzent für Standardordner	Acento en carpetas estándar	Accent des dossiers standard
+rules	Правила прозрачности	Opacity rules	Deckkraftregeln	Reglas de opacidad	Règles d’opacité
+fresh	Исходное значение не меняется без выбора.	Unselected settings are kept.	Nicht ausgewählte Werte bleiben erhalten.	Se conservan los ajustes no seleccionados.	Les valeurs non sélectionnées sont conservées.
